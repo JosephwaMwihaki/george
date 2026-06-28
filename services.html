@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Worldstride Tours & Travel | Air Ticketing, Visas, Transfers</title>
+    
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Explore Worldstride Tours and Travel services. We offer safari packaging, global air ticketing, local and international visa assistance, airport transfers, dhow cruises, and bike tours.">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: GLASS HEADER / NAVIGATION
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Header --> -->
+    <header class="header glass-panel scrolled" id="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Worldstride Tours Logo">
+            </a>
+            
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="services.html" class="nav-link active">Services</a>
+                <a href="packages.html" class="nav-link">Safari Packages</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="flex-center" style="gap: 16px;">
+                <button class="btn-primary" onclick="openBookingModal('General Inquiry')">
+                    Book Safari <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <div class="menu-toggle" id="mobile-menu-trigger">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: BREADCRUMB HEADER
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Breadcrumb --> -->
+    <section class="breadcrumb-section services-bg">
+        <div class="container">
+            <h1 class="breadcrumb-title">What We Do</h1>
+            <div class="breadcrumb-nav">
+                <a href="index.html">Home</a>
+                <i class="fa-solid fa-chevron-right" style="font-size: 0.8rem; margin: 0 4px;"></i>
+                <span>Services</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: SERVICES DESCRIPTION & CARDS GRID
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Services Grid --> -->
+    <section class="section container">
+        <div class="section-title-wrap">
+            <span class="subtitle">Our Specialties</span>
+            <h2 class="section-title">Complete Tours, Travel & Logistics Solutions</h2>
+            <p class="section-desc">We manage the full travel lifecycle to make your East African vacation smooth, safe, and absolutely memorable.</p>
+        </div>
+        
+        <div class="grid-3" style="margin-top: 50px;">
+            <!-- Service 1 -->
+            <div class="service-card anim-fade-up">
+                <div class="service-icon-box"><i class="fa-solid fa-plane-departure"></i></div>
+                <h3>Global Air Ticketing</h3>
+                <p>We provide absolute ticketing ease. Whether your priority is cost, flexibility, or convenience, we match you with the widest flight options.</p>
+                <button class="btn-book-sm" style="margin-top: 16px;" onclick="openBookingModal('Air Ticketing')">Inquire <i class="fa-solid fa-angle-right"></i></button>
+            </div>
+            
+            <!-- Service 2 -->
+            <div class="service-card anim-fade-up">
+                <div class="service-icon-box"><i class="fa-solid fa-passport"></i></div>
+                <h3>Visa Assistance</h3>
+                <p>Travel visas can be complex. We offer proficient, value-enhanced assistance for international and local visa applications, saving you time.</p>
+                <button class="btn-book-sm" style="margin-top: 16px;" onclick="openBookingModal('Visa Assistance')">Inquire <i class="fa-solid fa-angle-right"></i></button>
+            </div>
+            
+            <!-- Service 3 -->
+            <div class="service-card anim-fade-up">
+                <div class="service-icon-box"><i class="fa-solid fa-umbrella-beach"></i></div>
+                <h3>Custom Holiday Packages</h3>
+                <p>Designing tailor-made itineraries exactly how you like. You decide how, when, and where to travel, and the style of hotels to stay in.</p>
+                <button class="btn-book-sm" style="margin-top: 16px;" onclick="openBookingModal('Custom Holidays')">Inquire <i class="fa-solid fa-angle-right"></i></button>
+            </div>
+            
+            <!-- Service 4 -->
+            <div class="service-card anim-fade-up">
+                <div class="service-icon-box"><i class="fa-solid fa-ship"></i></div>
+                <h3>Sunset on a Dhow Cruise</h3>
+                <p>Celebrate magical coastlines. Snorkeling excursions, Swahili seafood dining, and sunset cruises aboard classic hand-built Swahili dhows.</p>
+                <button class="btn-book-sm" style="margin-top: 16px;" onclick="openBookingModal('Dhow Cruise')">Inquire <i class="fa-solid fa-angle-right"></i></button>
+            </div>
+            
+            <!-- Service 5 -->
+            <div class="service-card anim-fade-up">
+                <div class="service-icon-box"><i class="fa-solid fa-car-side"></i></div>
+                <h3>Airport & Hotel Transfers</h3>
+                <p>Secure, clean, and punctual transfers. Professional bilingual driver-guides meet you at Mombasa (MBA), Nairobi (NBO), or local Diani runways.</p>
+                <button class="btn-book-sm" style="margin-top: 16px;" onclick="openBookingModal('Airport Transfers')">Inquire <i class="fa-solid fa-angle-right"></i></button>
+            </div>
+            
+            <!-- Service 6 -->
+            <div class="service-card anim-fade-up">
+                <div class="service-icon-box"><i class="fa-solid fa-bicycle"></i></div>
+                <h3>Guided Bike Tours</h3>
+                <p>Active exploration of the breathtaking Diani scenery, sacred Kaya forests, local culture, and stunning beach paths with robust rental gear.</p>
+                <button class="btn-book-sm" style="margin-top: 16px;" onclick="openBookingModal('Bike Tours')">Inquire <i class="fa-solid fa-angle-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: CALL TO ADVENTURE (CTA BANNER)
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: It's Time to Start Adventures --> -->
+    <section class="section stats-section" style="padding: 100px 0; text-align: center;">
+        <div class="container" style="max-width: 800px;">
+            <span class="subtitle" style="color: var(--clr-primary);">It's Time to Start Your Adventures</span>
+            <h2 class="section-title" style="color: var(--clr-text-light); font-size: 2.8rem; margin-bottom: 24px;">Ready to Explore the Wonders of East Africa?</h2>
+            <p class="section-desc" style="color: rgba(255,255,255,0.85); margin-bottom: 40px; font-size: 1.15rem;">
+                "The customer is why we are here. If we take good care of them, they'll give us good reasons to remain." Connect with our travel planners today to outline your customized safari or beach itinerary.
+            </p>
+            <div class="flex-center" style="gap: 16px; flex-wrap: wrap;">
+                <button class="btn-primary" onclick="openBookingModal('General Inquiry')">Book Now via WhatsApp <i class="fa-brands fa-whatsapp"></i></button>
+                <a href="contact.html" class="btn-secondary" style="border-color: white; color: white;">Connect via Email</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: PREMIUM FOOTER
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Footer --> -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo-footer">
+                    <img src="assets/images/logo.png" alt="Worldstride Tours Logo">
+                </a>
+                <p>Worldstride Tours and Travel offers premium, memorable group and private safaris across East Africa. We tailor-make beach escapes, dhow cruises, and airport transfers with a personal touch.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=100088726187601" target="_blank" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://instagram.com/worldstridetourandtravel?igshid=Yzg5MTU1MDY=" target="_blank" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://api.whatsapp.com/send?phone=+254790262268" target="_blank" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <div class="footer-links-list">
+                    <a href="index.html">Home Base</a>
+                    <a href="about.html">Who We Are</a>
+                    <a href="services.html">Our Services</a>
+                    <a href="packages.html">Safari Packages</a>
+                    <a href="gallery.html">Visual Gallery</a>
+                    <a href="contact.html">Reach Us</a>
+                </div>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>Contact Details</h4>
+                <div class="footer-contact-list">
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Diani Beach Road, Kwale County, Kenya</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+254 790 262 268 / +254 702 933 611</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>george@worldstridetoursandtravel.co.ke</span>
+                    </div>
+                </div>
+                
+                <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); handleNewsletter();">
+                    <input type="email" id="newsletter-email" class="newsletter-input" placeholder="Your Email Address" required>
+                    <button type="submit" class="btn-newsletter">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>Copyright &copy; 2026 World Stride Tours and Travel. All Rights Reserved.</p>
+            <p>Upgraded Inspired Layout &bull; Premium Safari Aesthetics</p>
+        </div>
+    </footer>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: INTERACTIVE BOOKING MODAL
+         ========================================================================= -->
+    <div class="modal-overlay" id="booking-modal-overlay">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 class="modal-title" id="modal-package-title">Book Tour Package</h3>
+                <div class="modal-close" onclick="closeBookingModal()">&times;</div>
+            </div>
+            <div class="modal-body">
+                <form class="contact-form" id="modal-booking-form" onsubmit="event.preventDefault(); submitModalBooking();">
+                    <input type="hidden" id="modal-base-price" value="0">
+                    
+                    <div class="form-group-full">
+                        <label for="modal-name">Your Full Name *</label>
+                        <input type="text" id="modal-name" class="contact-input" placeholder="e.g. John Doe" required>
+                    </div>
+                    
+                    <div class="form-row-2" style="margin-top: 16px;">
+                        <div class="form-group-full">
+                            <label for="modal-email">Email Address *</label>
+                            <input type="email" id="modal-email" class="contact-input" placeholder="e.g. john@gmail.com" required>
+                        </div>
+                        <div class="form-group-full">
+                            <label for="modal-phone">WhatsApp Phone *</label>
+                            <input type="tel" id="modal-phone" class="contact-input" placeholder="e.g. +254 790 262 268" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row-2" style="margin-top: 16px;">
+                        <div class="form-group-full">
+                            <label for="modal-date">Target Departure Date *</label>
+                            <input type="date" id="modal-date" class="contact-input" required>
+                        </div>
+                        <div class="form-group-full">
+                            <label for="modal-travelers">Traveler Count *</label>
+                            <input type="number" id="modal-travelers" class="contact-input" min="1" value="1" oninput="recalculateModalPrice()" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group-full" style="margin-top: 16px;">
+                        <label for="modal-accommodation">Accommodation Level Preference</label>
+                        <select id="modal-accommodation" class="contact-select" onchange="recalculateModalPrice()">
+                            <option value="Standard">Standard / Mid-Range (Included)</option>
+                            <option value="Luxury">Luxury Glamping (+30% surcharge)</option>
+                            <option value="Budget">Eco Budget (-15% discount)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="glass-panel" style="margin-top: 24px; padding: 16px 20px; border-radius: var(--radius-sm); border-color: rgba(226, 105, 40, 0.2); display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-weight: 700; color: var(--clr-text-main);">Estimated Total Cost:</span>
+                        <span id="modal-estimated-price" style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--clr-primary);">$0 USD</span>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" style="justify-content: center; width: 100%; height: 50px; margin-top: 24px;">
+                        Send Booking Request via WhatsApp <i class="fa-brands fa-whatsapp"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================================
+         MOBILE NAV PANEL SIDEBAR
+         ========================================================================= -->
+    <div class="mobile-nav-overlay" id="mobile-menu-overlay"></div>
+    <div class="mobile-nav-menu" id="mobile-menu-panel">
+        <div class="mobile-menu-close" id="mobile-menu-close">&times;</div>
+        <div class="mobile-nav-links">
+            <a href="index.html" class="mobile-nav-link" onclick="closeMobileMenu()">Home Base</a>
+            <a href="about.html" class="mobile-nav-link" onclick="closeMobileMenu()">Who We Are</a>
+            <a href="services.html" class="mobile-nav-link" onclick="closeMobileMenu()">Our Services</a>
+            <a href="packages.html" class="mobile-nav-link" onclick="closeMobileMenu()">Tour Packages</a>
+            <a href="gallery.html" class="mobile-nav-link" onclick="closeMobileMenu()">Gallery</a>
+            <a href="contact.html" class="mobile-nav-link" onclick="closeMobileMenu()">Contact</a>
+        </div>
+        <button class="btn-primary" style="justify-content: center; margin-top: 20px;" onclick="closeMobileMenu(); openBookingModal('General Inquiry');">
+            Book Now <i class="fa-brands fa-whatsapp"></i>
+        </button>
+    </div>
+
+    <!-- Custom Logic Script -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

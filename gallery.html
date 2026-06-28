@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Gallery | Worldstride Tours & Travel | Safari & Coast Photos</title>
+    
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Browse the visual story of Worldstride Tours and Travel. Photos of wild animals in Kenya, pristine sands of Diani beach, and sunset cruises.">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: GLASS HEADER / NAVIGATION
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Header --> -->
+    <header class="header glass-panel scrolled" id="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Worldstride Tours Logo">
+            </a>
+            
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="packages.html" class="nav-link">Safari Packages</a>
+                <a href="gallery.html" class="nav-link active">Gallery</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="flex-center" style="gap: 16px;">
+                <button class="btn-primary" onclick="openBookingModal('General Inquiry')">
+                    Book Safari <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <div class="menu-toggle" id="mobile-menu-trigger">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: BREADCRUMB HEADER
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Breadcrumb --> -->
+    <section class="breadcrumb-section gallery-bg">
+        <div class="container">
+            <h1 class="breadcrumb-title">Expedition Gallery</h1>
+            <div class="breadcrumb-nav">
+                <a href="index.html">Home</a>
+                <i class="fa-solid fa-chevron-right" style="font-size: 0.8rem; margin: 0 4px;"></i>
+                <span>Gallery</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: PHOTO GALLERY GRID
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Photo Grid --> -->
+    <section class="section container">
+        <div class="section-title-wrap">
+            <span class="subtitle">Capturing Every Moment</span>
+            <h2 class="section-title">A Visual Expedition of East Africa</h2>
+            <p class="section-desc">Take a look at the wonders that await you. All photos represent real destinations covered in our scheduled packages.</p>
+        </div>
+        
+        <div class="gallery-grid">
+            <!-- Item 1 -->
+            <div class="gallery-item wide anim-fade-up">
+                <img src="assets/images/hero_safari.png" alt="Wildebeest Migration Maasai Mara">
+                <div class="gallery-overlay">
+                    <h4>The Great Migration</h4>
+                    <span>Maasai Mara, Kenya</span>
+                </div>
+            </div>
+            
+            <!-- Item 2 -->
+            <div class="gallery-item tall anim-fade-up">
+                <img src="assets/images/diani_beach.png" alt="Diani Beach Palm Silhouette">
+                <div class="gallery-overlay">
+                    <h4>Serene Tropical Shores</h4>
+                    <span>Diani Beach, Kenya</span>
+                </div>
+            </div>
+            
+            <!-- Item 3 -->
+            <div class="gallery-item anim-fade-up">
+                <img src="assets/images/wasini_dhow.png" alt="Snorkeling Kisite Wasini">
+                <div class="gallery-overlay">
+                    <h4>Kisite Marine Snorkeling</h4>
+                    <span>Wasini Island Day Tour</span>
+                </div>
+            </div>
+            
+            <!-- Item 4 -->
+            <div class="gallery-item anim-fade-up">
+                <img src="assets/images/bike_tour.png" alt="Biking through Diani Village">
+                <div class="gallery-overlay">
+                    <h4>Eco Biking Excursions</h4>
+                    <span>Diani Villages, Kenya</span>
+                </div>
+            </div>
+            
+            <!-- Item 5 -->
+            <div class="gallery-item wide anim-fade-up">
+                <img src="assets/images/hero_safari.png" alt="Majestic Elephant Herds Amboseli">
+                <div class="gallery-overlay">
+                    <h4>Kilimanjaro Elephants</h4>
+                    <span>Amboseli Safaris</span>
+                </div>
+            </div>
+            
+            <!-- Item 6 -->
+            <div class="gallery-item anim-fade-up">
+                <img src="assets/images/wasini_dhow.png" alt="Traditional Swahili Dhow sunset sailing cruise">
+                <div class="gallery-overlay">
+                    <h4>Sunset Dhow Cruise</h4>
+                    <span>Indian Ocean Waters</span>
+                </div>
+            </div>
+            
+            <!-- Item 7 -->
+            <div class="gallery-item anim-fade-up">
+                <img src="assets/images/hero_safari.png" alt="Rare Sable Antelope in Shimba Hills">
+                <div class="gallery-overlay">
+                    <h4>Rare Sable Antelope</h4>
+                    <span>Shimba Hills Forest</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: PREMIUM FOOTER
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Footer --> -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo-footer">
+                    <img src="assets/images/logo.png" alt="Worldstride Tours Logo">
+                </a>
+                <p>Worldstride Tours and Travel offers premium, memorable group and private safaris across East Africa. We tailor-make beach escapes, dhow cruises, and airport transfers with a personal touch.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=100088726187601" target="_blank" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://instagram.com/worldstridetourandtravel?igshid=Yzg5MTU1MDY=" target="_blank" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://api.whatsapp.com/send?phone=+254790262268" target="_blank" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <div class="footer-links-list">
+                    <a href="index.html">Home Base</a>
+                    <a href="about.html">Who We Are</a>
+                    <a href="services.html">Our Services</a>
+                    <a href="packages.html">Safari Packages</a>
+                    <a href="gallery.html">Visual Gallery</a>
+                    <a href="contact.html">Reach Us</a>
+                </div>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>Contact Details</h4>
+                <div class="footer-contact-list">
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Diani Beach Road, Kwale County, Kenya</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+254 790 262 268 / +254 702 933 611</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>george@worldstridetoursandtravel.co.ke</span>
+                    </div>
+                </div>
+                
+                <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); handleNewsletter();">
+                    <input type="email" id="newsletter-email" class="newsletter-input" placeholder="Your Email Address" required>
+                    <button type="submit" class="btn-newsletter">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>Copyright &copy; 2026 World Stride Tours and Travel. All Rights Reserved.</p>
+            <p>Upgraded Inspired Layout &bull; Premium Safari Aesthetics</p>
+        </div>
+    </footer>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: INTERACTIVE BOOKING MODAL
+         ========================================================================= -->
+    <div class="modal-overlay" id="booking-modal-overlay">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 class="modal-title" id="modal-package-title">Book Tour Package</h3>
+                <div class="modal-close" onclick="closeBookingModal()">&times;</div>
+            </div>
+            <div class="modal-body">
+                <form class="contact-form" id="modal-booking-form" onsubmit="event.preventDefault(); submitModalBooking();">
+                    <input type="hidden" id="modal-base-price" value="0">
+                    
+                    <div class="form-group-full">
+                        <label for="modal-name">Your Full Name *</label>
+                        <input type="text" id="modal-name" class="contact-input" placeholder="e.g. John Doe" required>
+                    </div>
+                    
+                    <div class="form-row-2" style="margin-top: 16px;">
+                        <div class="form-group-full">
+                            <label for="modal-email">Email Address *</label>
+                            <input type="email" id="modal-email" class="contact-input" placeholder="e.g. john@gmail.com" required>
+                        </div>
+                        <div class="form-group-full">
+                            <label for="modal-phone">WhatsApp Phone *</label>
+                            <input type="tel" id="modal-phone" class="contact-input" placeholder="e.g. +254 790 262 268" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row-2" style="margin-top: 16px;">
+                        <div class="form-group-full">
+                            <label for="modal-date">Target Departure Date *</label>
+                            <input type="date" id="modal-date" class="contact-input" required>
+                        </div>
+                        <div class="form-group-full">
+                            <label for="modal-travelers">Traveler Count *</label>
+                            <input type="number" id="modal-travelers" class="contact-input" min="1" value="1" oninput="recalculateModalPrice()" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group-full" style="margin-top: 16px;">
+                        <label for="modal-accommodation">Accommodation Level Preference</label>
+                        <select id="modal-accommodation" class="contact-select" onchange="recalculateModalPrice()">
+                            <option value="Standard">Standard / Mid-Range (Included)</option>
+                            <option value="Luxury">Luxury Glamping (+30% surcharge)</option>
+                            <option value="Budget">Eco Budget (-15% discount)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="glass-panel" style="margin-top: 24px; padding: 16px 20px; border-radius: var(--radius-sm); border-color: rgba(226, 105, 40, 0.2); display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-weight: 700; color: var(--clr-text-main);">Estimated Total Cost:</span>
+                        <span id="modal-estimated-price" style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--clr-primary);">$0 USD</span>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" style="justify-content: center; width: 100%; height: 50px; margin-top: 24px;">
+                        Send Booking Request via WhatsApp <i class="fa-brands fa-whatsapp"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================================
+         MOBILE NAV PANEL SIDEBAR
+         ========================================================================= -->
+    <div class="mobile-nav-overlay" id="mobile-menu-overlay"></div>
+    <div class="mobile-nav-menu" id="mobile-menu-panel">
+        <div class="mobile-menu-close" id="mobile-menu-close">&times;</div>
+        <div class="mobile-nav-links">
+            <a href="index.html" class="mobile-nav-link" onclick="closeMobileMenu()">Home Base</a>
+            <a href="about.html" class="mobile-nav-link" onclick="closeMobileMenu()">Who We Are</a>
+            <a href="services.html" class="mobile-nav-link" onclick="closeMobileMenu()">Our Services</a>
+            <a href="packages.html" class="mobile-nav-link" onclick="closeMobileMenu()">Tour Packages</a>
+            <a href="gallery.html" class="mobile-nav-link" onclick="closeMobileMenu()">Gallery</a>
+            <a href="contact.html" class="mobile-nav-link" onclick="closeMobileMenu()">Contact</a>
+        </div>
+        <button class="btn-primary" style="justify-content: center; margin-top: 20px;" onclick="closeMobileMenu(); openBookingModal('General Inquiry');">
+            Book Now <i class="fa-brands fa-whatsapp"></i>
+        </button>
+    </div>
+
+    <!-- Custom Logic Script -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

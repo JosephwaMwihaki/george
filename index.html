@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worldstride Tours & Travel | Premium East Africa Safaris & Diani Beach Holidays</title>
+    
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Worldstride Tours and Travel offers premium East Africa safari tours. Explore Kenya, Tanzania, Diani Beach and beyond with expert local guides and customized travel packages.">
+    <meta name="keywords" content="Kenya safari, Tanzania tours, Diani beach holiday, Dhow cruise Wasini, air ticketing Kenya, visa assistance, airport transfers Diani, East Africa travel agency">
+    
+    <!-- Open Graph (Facebook / WhatsApp sharing) -->
+    <meta property="og:title" content="Worldstride Tours & Travel | Discover Your East Africa Safari">
+    <meta property="og:description" content="Premium East Africa safari tours and custom holiday packages. Explore Kenya, Tanzania, and the beautiful Diani Beach coast.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/hero_safari.png">
+    
+    <!-- Fonts & Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: GLASS HEADER / NAVIGATION
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Header --> -->
+    <header class="header glass-panel" id="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Worldstride Tours & Travel Logo">
+            </a>
+            
+            <nav class="nav">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="packages.html" class="nav-link">Safari Packages</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="flex-center" style="gap: 16px;">
+                <button class="btn-primary" onclick="openBookingModal('General Inquiry')">
+                    Book Safari <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <div class="menu-toggle" id="mobile-menu-trigger">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: HERO SECTION WITH SEARCH FILTER WIDGET
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Hero --> -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h5 class="hero-subtitle">Unparalleled East African Expeditions</h5>
+            <h1 class="hero-title">Discover Africa's Majesty & Coastal Wonders</h1>
+            <p class="hero-desc">Embark on extraordinary group or private safaris across Kenya and Tanzania. Relax on the pristine white sands of Diani Beach. Your adventure starts here.</p>
+            <div class="flex-center" style="gap: 16px; flex-wrap: wrap;">
+                <a href="packages.html" class="btn-primary">Explore Packages <i class="fa-solid fa-binoculars"></i></a>
+                <a href="about.html" class="btn-secondary" style="border-color: white; color: white;">Who We Are</a>
+            </div>
+        </div>
+
+        <!-- Floating Search Filter Panel -->
+        <div class="search-widget glass-panel">
+            <form class="search-form" id="search-form" onsubmit="event.preventDefault(); handleSearch();">
+                <div class="form-group">
+                    <label for="search-dest"><i class="fa-solid fa-location-dot"></i> Destination</label>
+                    <select id="search-dest" class="search-input">
+                        <option value="all">All Destinations</option>
+                        <option value="safari">Wildlife & Safari</option>
+                        <option value="coast">Coastal Beaches</option>
+                        <option value="active">Active & Bike Tours</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="search-duration"><i class="fa-solid fa-clock"></i> Duration</label>
+                    <select id="search-duration" class="search-input">
+                        <option value="all">Any Duration</option>
+                        <option value="short">1 - 3 Days</option>
+                        <option value="medium">4 - 6 Days</option>
+                        <option value="long">7+ Days</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="search-budget"><i class="fa-solid fa-wallet"></i> Max Budget</label>
+                    <select id="search-budget" class="search-input">
+                        <option value="all">Any Budget</option>
+                        <option value="300">Under $300</option>
+                        <option value="600">Under $600</option>
+                        <option value="1200">Under $1200</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; height: 50px;">
+                    Search Tours <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: TOUR CATEGORIES
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Categories --> -->
+    <section class="section container" id="categories" style="padding-top: 150px;">
+        <div class="section-title-wrap">
+            <span class="subtitle">Select Adventure Type</span>
+            <h2 class="section-title">How Do You Want to Explore East Africa?</h2>
+            <p class="section-desc">We coordinate diverse, customized itineraries designed to suit your schedule and budget. Choose your favorite travel theme below.</p>
+        </div>
+        
+        <div class="grid-4 categories-wrapper">
+            <div class="category-card text-center anim-fade-up" onclick="window.location.href='packages.html?dest=safari'">
+                <i class="fa-solid fa-paw category-icon"></i>
+                <h3>Wildlife Safaris</h3>
+                <p>Track the Big Five in Maasai Mara, Serengeti, Amboseli, and Tsavo.</p>
+            </div>
+            
+            <div class="category-card text-center anim-fade-up" onclick="window.location.href='packages.html?dest=coast'">
+                <i class="fa-solid fa-umbrella-beach category-icon"></i>
+                <h3>Beach Escapes</h3>
+                <p>Soak up the sun on Diani Beach, the crown jewel of the Kenyan coast.</p>
+            </div>
+            
+            <div class="category-card text-center anim-fade-up" onclick="window.location.href='packages.html?dest=coast'">
+                <i class="fa-solid fa-ship category-icon"></i>
+                <h3>Dhow Cruises</h3>
+                <p>Embark on magical sunset dhow trips, dolphin spotting & Swahili lunches.</p>
+            </div>
+            
+            <div class="category-card text-center anim-fade-up" onclick="window.location.href='packages.html?dest=active'">
+                <i class="fa-solid fa-bicycle category-icon"></i>
+                <h3>Bike & Active</h3>
+                <p>Pedal through coastal villages, forests, and explore Diani on two wheels.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: ABOUT US INTRODUCTION
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: About Intro --> -->
+    <section class="section" id="about" style="background-color: var(--clr-bg-card);">
+        <div class="container about-grid">
+            <div class="about-img-group">
+                <img src="assets/images/hero_safari.png" alt="Safari Jeep Viewing Wildlife" class="about-img-1">
+                <img src="assets/images/diani_beach.png" alt="Diani Beach Turquoise Waters" class="about-img-2">
+                <div class="experience-badge">
+                    <span class="years">12+</span>
+                    <span class="text">Years of Safaris</span>
+                </div>
+            </div>
+            
+            <div class="about-info-block">
+                <span class="subtitle">Who We Are</span>
+                <h2 class="section-title" style="margin-left: 0; text-align: left; font-size: 2.2rem; margin-bottom: 24px;">Discovering Africa's Wonders with a Personal Touch</h2>
+                <p class="section-desc" style="margin-left: 0; text-align: left; margin-bottom: 20px;">
+                    Worldstride Tours and Travel is a premium tour operator headquartered on <strong>Diani Beach Road, Kenya</strong>. We specialize in curating unbelievable expeditions and wildlife adventures across East Africa.
+                </p>
+                <p class="section-desc" style="margin-left: 0; text-align: left; margin-bottom: 24px;">
+                    Whether joining our scheduled weekly group departures to reduce costs and forge new friendships, or booking a highly customized, private tailor-made safari, we ensure flexible itineraries and accommodation options that match your expectations.
+                </p>
+                
+                <h3 style="font-size: 1.2rem; margin-bottom: 16px;"><i class="fa-solid fa-bullseye" style="color: var(--clr-primary); margin-right: 8px;"></i>Our Mission</h3>
+                <p class="section-desc" style="margin-left: 0; text-align: left; margin-bottom: 28px;">
+                    To provide a personal touch and a great customer service experience to our clients, ensuring comfortable journeys, expert bilingual driver-guides, and memories that last a lifetime.
+                </p>
+                
+                <a href="about.html" class="btn-primary">Learn More About Us <i class="fa-solid fa-circle-info"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: FEATURED TOUR PACKAGES
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Featured Packages --> -->
+    <section class="section container" id="packages">
+        <div class="section-title-wrap">
+            <span class="subtitle">Featured Journeys</span>
+            <h2 class="section-title">Popular Destination Programs</h2>
+            <p class="section-desc">Take a look at our highly popular, hand-crafted packages. Rates include expert guidance, robust transfers, and curated accommodations.</p>
+        </div>
+        
+        <div class="grid-3 packages-wrapper">
+            <!-- Package 1 -->
+            <div class="package-card anim-fade-up" data-dest="safari" data-price="950">
+                <div class="package-img-wrap">
+                    <img src="assets/images/hero_safari.png" alt="Maasai Mara & Serengeti Safari" class="package-img">
+                    <span class="package-badge">Group / Private</span>
+                    <span class="package-price-tag">$950/Person</span>
+                </div>
+                <div class="package-content">
+                    <div class="package-meta">
+                        <span><i class="fa-solid fa-clock"></i> 7 Days / 6 Nights</span>
+                        <span><i class="fa-solid fa-user-group"></i> Max 7 Travelers</span>
+                    </div>
+                    <h3 class="package-title">7 Days Maasai Mara & Serengeti Wild Safari</h3>
+                    <p class="package-desc">Cross-border expedition tracking the Great Migration. Explore the iconic plains, view leopards, lions, cheetahs, and stay in premium luxury campsites.</p>
+                    <div class="package-footer">
+                        <div class="package-rating">
+                            <i class="fa-solid fa-star"></i> 4.9 <span>(84 Reviews)</span>
+                        </div>
+                        <div class="btn-book-sm" onclick="openBookingModal('7 Days Maasai Mara & Serengeti Wild Safari', 950)">
+                            Book Now <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Package 2 -->
+            <div class="package-card anim-fade-up" data-dest="coast" data-price="290">
+                <div class="package-img-wrap">
+                    <img src="assets/images/diani_beach.png" alt="Diani Beach Escape" class="package-img">
+                    <span class="package-badge">Beach Holiday</span>
+                    <span class="package-price-tag">$290/Person</span>
+                </div>
+                <div class="package-content">
+                    <div class="package-meta">
+                        <span><i class="fa-solid fa-clock"></i> 3 Days / 2 Nights</span>
+                        <span><i class="fa-solid fa-user-group"></i> Couples & Families</span>
+                    </div>
+                    <h3 class="package-title">3 Days Premium Diani Beach Coastal Escape</h3>
+                    <p class="package-desc">Unwind on the world-class Diani white sandy beaches. Package includes premium beachfront villa stays, transfers, breakfast, and marine snorkeling.</p>
+                    <div class="package-footer">
+                        <div class="package-rating">
+                            <i class="fa-solid fa-star"></i> 4.8 <span>(56 Reviews)</span>
+                        </div>
+                        <div class="btn-book-sm" onclick="openBookingModal('3 Days Premium Diani Beach Coastal Escape', 290)">
+                            Book Now <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Package 3 -->
+            <div class="package-card anim-fade-up" data-dest="coast" data-price="85">
+                <div class="package-img-wrap">
+                    <img src="assets/images/wasini_dhow.png" alt="Wasini Dhow Cruise" class="package-img">
+                    <span class="package-badge">Day Tour</span>
+                    <span class="package-price-tag">$85/Person</span>
+                </div>
+                <div class="package-content">
+                    <div class="package-meta">
+                        <span><i class="fa-solid fa-clock"></i> 1 Full Day</span>
+                        <span><i class="fa-solid fa-user-group"></i> Open Group</span>
+                    </div>
+                    <h3 class="package-title">Sunset Dhow Cruise & Wasini Island Marine Tour</h3>
+                    <p class="package-desc">Sail on a traditional Swahili wooden dhow. Spot dolphins, snorkel in Kisite Marine Park, and relish a mouth-watering Swahili seafood lunch on Wasini.</p>
+                    <div class="package-footer">
+                        <div class="package-rating">
+                            <i class="fa-solid fa-star"></i> 4.7 <span>(120 Reviews)</span>
+                        </div>
+                        <div class="btn-book-sm" onclick="openBookingModal('Sunset Dhow Cruise & Wasini Island Marine Tour', 85)">
+                            Book Now <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center" style="margin-top: 50px;">
+            <a href="packages.html" class="btn-secondary">View All Safari Packages <i class="fa-solid fa-compass"></i></a>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: STATS COUNTERS (PARALLAX EFFECT)
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Stats --> -->
+    <section class="section stats-section" id="stats">
+        <div class="container grid-4">
+            <div class="stat-item">
+                <span class="stat-num" data-val="12">0</span><span class="stat-num" style="font-size: 3.5rem; margin-left: 0; color: var(--clr-primary);">+</span>
+                <div class="stat-title">Years Experience</div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num" data-val="97">0</span><span class="stat-num" style="font-size: 3.5rem; margin-left: 0; color: var(--clr-primary);">%</span>
+                <div class="stat-title">Retention Rate</div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num" data-val="8">0</span><span class="stat-num" style="font-size: 3.5rem; margin-left: 0; color: var(--clr-primary);">k+</span>
+                <div class="stat-title">Tours Completed</div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num" data-val="19">0</span><span class="stat-num" style="font-size: 3.5rem; margin-left: 0; color: var(--clr-primary);">k+</span>
+                <div class="stat-title">Happy Travellers</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: TESTIMONIALS SLIDER
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Testimonials --> -->
+    <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-title-wrap">
+                <span class="subtitle">What Travelers Say</span>
+                <h2 class="section-title">Testimonials From Around the Globe</h2>
+                <p class="section-desc">We measure our success by the joy and comfort of our travelers. Here is what they have to say about the Worldstride team.</p>
+            </div>
+            
+            <div class="testimonial-container">
+                <div class="testimonial-slider" id="testimonial-slider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide">
+                        <p class="testi-quote">"Our 7-day safari to Maasai Mara and Serengeti organized by George and the Worldstride team was spectacular. The driver-guide was bilingual, highly knowledgeable, and spotted all the Big Five. The glamping tents were top tier. Highly recommend!"</p>
+                        <div class="testi-user">
+                            <img src="assets/images/diani_beach.png" alt="Andrew Simon" class="testi-avatar">
+                            <span class="testi-name">Andrew Simon</span>
+                            <span class="testi-role">Travel Blogger, USA</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <p class="testi-quote">"Diani Beach is paradise! Worldstride arranged our beach escape along with the Wasini Island dhow cruise. Spotting humpback dolphins and snorkeling in Kisite was absolute magic. The Swahili seafood lunch was unforgettable!"</p>
+                        <div class="testi-user">
+                            <img src="assets/images/wasini_dhow.png" alt="Maria Doe" class="testi-avatar">
+                            <span class="testi-name">Maria Doe</span>
+                            <span class="testi-role">Family Traveler, Germany</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <p class="testi-quote">"We booked a custom bike tour and Shimba Hills day trip. Getting so close to nature on bicycles and seeing the Sheldrick waterfalls was a core memory. The personal touch they provide is wonderful."</p>
+                        <div class="testi-user">
+                            <img src="assets/images/bike_tour.png" alt="Angelina Rose" class="testi-avatar">
+                            <span class="testi-name">Angelina Rose</span>
+                            <span class="testi-role">Eco-Adventurer, UK</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-dots" id="slider-dots">
+                    <span class="dot active" onclick="setSlide(0)"></span>
+                    <span class="dot" onclick="setSlide(1)"></span>
+                    <span class="dot" onclick="setSlide(2)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: PREMIUM FOOTER
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Footer --> -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo-footer">
+                    <img src="assets/images/logo.png" alt="Worldstride Tours Logo">
+                </a>
+                <p>Worldstride Tours and Travel offers premium, memorable group and private safaris across East Africa. We tailor-make beach escapes, dhow cruises, and airport transfers with a personal touch.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=100088726187601" target="_blank" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://instagram.com/worldstridetourandtravel?igshid=Yzg5MTU1MDY=" target="_blank" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://api.whatsapp.com/send?phone=+254790262268" target="_blank" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <div class="footer-links-list">
+                    <a href="index.html">Home Base</a>
+                    <a href="about.html">Who We Are</a>
+                    <a href="services.html">Our Services</a>
+                    <a href="packages.html">Safari Packages</a>
+                    <a href="gallery.html">Visual Gallery</a>
+                    <a href="contact.html">Reach Us</a>
+                </div>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>Contact Details</h4>
+                <div class="footer-contact-list">
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Diani Beach Road, Kwale County, Kenya</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+254 790 262 268 / +254 702 933 611</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>george@worldstridetoursandtravel.co.ke</span>
+                    </div>
+                </div>
+                
+                <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); handleNewsletter();">
+                    <input type="email" id="newsletter-email" class="newsletter-input" placeholder="Your Email Address" required>
+                    <button type="submit" class="btn-newsletter">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>Copyright &copy; 2026 World Stride Tours and Travel. All Rights Reserved.</p>
+            <p>Upgraded Inspired Layout &bull; Premium Safari Aesthetics</p>
+        </div>
+    </footer>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: INTERACTIVE BOOKING MODAL
+         ========================================================================= -->
+    <div class="modal-overlay" id="booking-modal-overlay">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 class="modal-title" id="modal-package-title">Book Tour Package</h3>
+                <div class="modal-close" onclick="closeBookingModal()">&times;</div>
+            </div>
+            <div class="modal-body">
+                <form class="contact-form" id="modal-booking-form" onsubmit="event.preventDefault(); submitModalBooking();">
+                    <input type="hidden" id="modal-base-price" value="0">
+                    
+                    <div class="form-group-full">
+                        <label for="modal-name">Your Full Name *</label>
+                        <input type="text" id="modal-name" class="contact-input" placeholder="e.g. John Doe" required>
+                    </div>
+                    
+                    <div class="form-row-2" style="margin-top: 16px;">
+                        <div class="form-group-full">
+                            <label for="modal-email">Email Address *</label>
+                            <input type="email" id="modal-email" class="contact-input" placeholder="e.g. john@gmail.com" required>
+                        </div>
+                        <div class="form-group-full">
+                            <label for="modal-phone">WhatsApp Phone *</label>
+                            <input type="tel" id="modal-phone" class="contact-input" placeholder="e.g. +254 790 262 268" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row-2" style="margin-top: 16px;">
+                        <div class="form-group-full">
+                            <label for="modal-date">Target Departure Date *</label>
+                            <input type="date" id="modal-date" class="contact-input" required>
+                        </div>
+                        <div class="form-group-full">
+                            <label for="modal-travelers">Traveler Count *</label>
+                            <input type="number" id="modal-travelers" class="contact-input" min="1" value="1" oninput="recalculateModalPrice()" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group-full" style="margin-top: 16px;">
+                        <label for="modal-accommodation">Accommodation Level Preference</label>
+                        <select id="modal-accommodation" class="contact-select" onchange="recalculateModalPrice()">
+                            <option value="Standard">Standard / Mid-Range (Included)</option>
+                            <option value="Luxury">Luxury Glamping (+30% surcharge)</option>
+                            <option value="Budget">Eco Budget (-15% discount)</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Real-time price calculation box -->
+                    <div class="glass-panel" style="margin-top: 24px; padding: 16px 20px; border-radius: var(--radius-sm); border-color: rgba(226, 105, 40, 0.2); display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-weight: 700; color: var(--clr-text-main);">Estimated Total Cost:</span>
+                        <span id="modal-estimated-price" style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--clr-primary);">$0 USD</span>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" style="justify-content: center; width: 100%; height: 50px; margin-top: 24px;">
+                        Send Booking Request via WhatsApp <i class="fa-brands fa-whatsapp"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================================
+         MOBILE NAV PANEL SIDEBAR
+         ========================================================================= -->
+    <div class="mobile-nav-overlay" id="mobile-menu-overlay"></div>
+    <div class="mobile-nav-menu" id="mobile-menu-panel">
+        <div class="mobile-menu-close" id="mobile-menu-close">&times;</div>
+        <div class="mobile-nav-links">
+            <a href="index.html" class="mobile-nav-link" onclick="closeMobileMenu()">Home Base</a>
+            <a href="about.html" class="mobile-nav-link" onclick="closeMobileMenu()">Who We Are</a>
+            <a href="services.html" class="mobile-nav-link" onclick="closeMobileMenu()">Our Services</a>
+            <a href="packages.html" class="mobile-nav-link" onclick="closeMobileMenu()">Tour Packages</a>
+            <a href="gallery.html" class="mobile-nav-link" onclick="closeMobileMenu()">Gallery</a>
+            <a href="contact.html" class="mobile-nav-link" onclick="closeMobileMenu()">Contact</a>
+        </div>
+        <button class="btn-primary" style="justify-content: center; margin-top: 20px;" onclick="closeMobileMenu(); openBookingModal('General Inquiry');">
+            Book Now <i class="fa-brands fa-whatsapp"></i>
+        </button>
+    </div>
+
+    <!-- Custom Logic Script -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

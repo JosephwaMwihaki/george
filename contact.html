@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Worldstride Tours & Travel | Diani Beach Road, Kenya</title>
+    
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Get in touch with Worldstride Tours and Travel. Contact us on Diani Beach Road, Kwale, Kenya. Send a WhatsApp booking inquiry or email george@worldstridetoursandtravel.co.ke">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: GLASS HEADER / NAVIGATION
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Header --> -->
+    <header class="header glass-panel scrolled" id="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Worldstride Tours Logo">
+            </a>
+            
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="packages.html" class="nav-link">Safari Packages</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+            
+            <div class="flex-center" style="gap: 16px;">
+                <button class="btn-primary" onclick="openBookingModal('General Inquiry')">
+                    Book Safari <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <div class="menu-toggle" id="mobile-menu-trigger">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: BREADCRUMB HEADER
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Breadcrumb --> -->
+    <section class="breadcrumb-section contact-bg">
+        <div class="container">
+            <h1 class="breadcrumb-title">Contact Our Advisors</h1>
+            <div class="breadcrumb-nav">
+                <a href="index.html">Home</a>
+                <i class="fa-solid fa-chevron-right" style="font-size: 0.8rem; margin: 0 4px;"></i>
+                <span>Contact Us</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: CONTACT DETAIL CARDS & WHATSAPP FORM
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Contact Details Form --> -->
+    <section class="section contact-section" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info-cards">
+                <div class="section-title-wrap" style="text-align: left; margin-bottom: 30px;">
+                    <span class="subtitle">Get In Touch</span>
+                    <h2 class="section-title" style="margin-left: 0; text-align: left; font-size: 2.2rem; margin-bottom: 16px;">We're Ready, Let's Talk.</h2>
+                    <p class="section-desc" style="margin-left: 0; text-align: left;">Connect directly with our primary advisors on Diani Beach Road, Kwale County, Kenya.</p>
+                </div>
+                
+                <div class="contact-info-card anim-fade-up">
+                    <div class="contact-card-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <div class="contact-card-content">
+                        <h4>Office Location</h4>
+                        <p>Diani Beach Road, Kwale County, Kenya</p>
+                    </div>
+                </div>
+                
+                <div class="contact-info-card anim-fade-up">
+                    <div class="contact-card-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                    <div class="contact-card-content">
+                        <h4>Call / WhatsApp Us</h4>
+                        <p style="margin-bottom: 4px;"><a href="tel:+254790262268">+254 790 262 268</a></p>
+                        <p><a href="tel:+254702933611">+254 702 933 611</a></p>
+                    </div>
+                </div>
+                
+                <div class="contact-info-card anim-fade-up">
+                    <div class="contact-card-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                    <div class="contact-card-content">
+                        <h4>Send An Email</h4>
+                        <p><a href="mailto:george@worldstridetoursandtravel.co.ke">george@worldstridetoursandtravel.co.ke</a></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form-card anim-fade-up">
+                <h3 style="font-size: 1.4rem; margin-bottom: 24px;">Send a Direct Booking Inquiry</h3>
+                <form class="contact-form" id="booking-inquiry-form" onsubmit="event.preventDefault(); submitInquiry();">
+                    <div class="form-row-2">
+                        <div class="form-group-full">
+                            <label for="form-name">Your Full Name *</label>
+                            <input type="text" id="form-name" class="contact-input" placeholder="e.g. John Smith" required>
+                        </div>
+                        <div class="form-email">
+                            <label for="form-email">Your Email Address *</label>
+                            <input type="email" id="form-email" class="contact-input" placeholder="e.g. john@example.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row-2">
+                        <div class="form-group-full">
+                            <label for="form-phone">Phone / WhatsApp Number *</label>
+                            <input type="tel" id="form-phone" class="contact-input" placeholder="e.g. +1 555 123 456" required>
+                        </div>
+                        <div class="form-group-full">
+                            <label for="form-package">Select Holiday Package *</label>
+                            <select id="form-package" class="contact-select" required>
+                                <option value="General Inquiry">General Safari Inquiry</option>
+                                <option value="7 Days Maasai Mara & Serengeti Safari">7 Days Maasai Mara & Serengeti Safari</option>
+                                <option value="3 Days Diani Beach Escape">3 Days Diani Beach Escape</option>
+                                <option value="Sunset Dhow Cruise Wasini">Sunset Dhow Cruise Wasini</option>
+                                <option value="Diani Kaya Forest Bike Tour">Diani Kaya Forest Bike Tour</option>
+                                <option value="4 Days Amboseli & Tsavo Adventure">4 Days Amboseli & Tsavo Adventure</option>
+                                <option value="Shimba Hills Day Safari">Shimba Hills Day Safari</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row-2">
+                        <div class="form-group-full">
+                            <label for="form-date">Estimated Departure Date</label>
+                            <input type="date" id="form-date" class="contact-input">
+                        </div>
+                        <div class="form-group-full">
+                            <label for="form-travelers">Number of Travelers</label>
+                            <input type="number" id="form-travelers" class="contact-input" min="1" value="1">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group-full">
+                        <label for="form-msg">Custom Travel Requirements / Notes</label>
+                        <textarea id="form-msg" class="contact-textarea" placeholder="Describe any accommodation level preference (luxury/mid-range/budget), transfer needs, or tailor-made requirements..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" style="justify-content: center; width: 100%; height: 50px;">
+                        Connect via WhatsApp <i class="fa-brands fa-whatsapp"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+        
+        <!-- =========================================================================
+             ELEMENTOR TEMPLATE BLOCK: EMBEDDED MAP SLIME
+             ========================================================================= -->
+        <!-- <!-- Elementor Section: Interactive Map --> -->
+        <div class="container map-container anim-fade-up">
+            <!-- Simulated Google Map using customized styled layout -->
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15914.869032791404!2d39.56303254999999!3d-4.28825835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x184043b2f96cfb4b%3A0xe1cb8d313ea0f055!2sDiani%20Beach%20Road%2C%20Ukunda!5e0!3m2!1sen!2ske!4v1700000000000!5m2!1sen!2ske" 
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: PREMIUM FOOTER
+         ========================================================================= -->
+    <!-- <!-- Elementor Section: Footer --> -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo-footer">
+                    <img src="assets/images/logo.png" alt="Worldstride Tours Logo">
+                </a>
+                <p>Worldstride Tours and Travel offers premium, memorable group and private safaris across East Africa. We tailor-make beach escapes, dhow cruises, and airport transfers with a personal touch.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=100088726187601" target="_blank" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://instagram.com/worldstridetourandtravel?igshid=Yzg5MTU1MDY=" target="_blank" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://api.whatsapp.com/send?phone=+254790262268" target="_blank" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <div class="footer-links-list">
+                    <a href="index.html">Home Base</a>
+                    <a href="about.html">Who We Are</a>
+                    <a href="services.html">Our Services</a>
+                    <a href="packages.html">Safari Packages</a>
+                    <a href="gallery.html">Visual Gallery</a>
+                    <a href="contact.html">Reach Us</a>
+                </div>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>Contact Details</h4>
+                <div class="footer-contact-list">
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Diani Beach Road, Kwale County, Kenya</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+254 790 262 268 / +254 702 933 611</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>george@worldstridetoursandtravel.co.ke</span>
+                    </div>
+                </div>
+                
+                <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); handleNewsletter();">
+                    <input type="email" id="newsletter-email" class="newsletter-input" placeholder="Your Email Address" required>
+                    <button type="submit" class="btn-newsletter">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>Copyright &copy; 2026 World Stride Tours and Travel. All Rights Reserved.</p>
+            <p>Upgraded Inspired Layout &bull; Premium Safari Aesthetics</p>
+        </div>
+    </footer>
+
+    <!-- =========================================================================
+         ELEMENTOR TEMPLATE BLOCK: INTERACTIVE BOOKING MODAL
+         ========================================================================= -->
+    <div class="modal-overlay" id="booking-modal-overlay">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 class="modal-title" id="modal-package-title">Book Tour Package</h3>
+                <div class="modal-close" onclick="closeBookingModal()">&times;</div>
+            </div>
+            <div class="modal-body">
+                <form class="contact-form" id="modal-booking-form" onsubmit="event.preventDefault(); submitModalBooking();">
+                    <input type="hidden" id="modal-base-price" value="0">
+                    
+                    <div class="form-group-full">
+                        <label for="modal-name">Your Full Name *</label>
+                        <input type="text" id="modal-name" class="contact-input" placeholder="e.g. John Doe" required>
+                    </div>
+                    
+                    <div class="form-row-2" style="margin-top: 16px;">
+                        <div class="form-group-full">
+                            <label for="modal-email">Email Address *</label>
+                            <input type="email" id="modal-email" class="contact-input" placeholder="e.g. john@gmail.com" required>
+                        </div>
+                        <div class="form-group-full">
+                            <label for="modal-phone">WhatsApp Phone *</label>
+                            <input type="tel" id="modal-phone" class="contact-input" placeholder="e.g. +254 790 262 268" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row-2" style="margin-top: 16px;">
+                        <div class="form-group-full">
+                            <label for="modal-date">Target Departure Date *</label>
+                            <input type="date" id="modal-date" class="contact-input" required>
+                        </div>
+                        <div class="form-group-full">
+                            <label for="modal-travelers">Traveler Count *</label>
+                            <input type="number" id="modal-travelers" class="contact-input" min="1" value="1" oninput="recalculateModalPrice()" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group-full" style="margin-top: 16px;">
+                        <label for="modal-accommodation">Accommodation Level Preference</label>
+                        <select id="modal-accommodation" class="contact-select" onchange="recalculateModalPrice()">
+                            <option value="Standard">Standard / Mid-Range (Included)</option>
+                            <option value="Luxury">Luxury Glamping (+30% surcharge)</option>
+                            <option value="Budget">Eco Budget (-15% discount)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="glass-panel" style="margin-top: 24px; padding: 16px 20px; border-radius: var(--radius-sm); border-color: rgba(226, 105, 40, 0.2); display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-weight: 700; color: var(--clr-text-main);">Estimated Total Cost:</span>
+                        <span id="modal-estimated-price" style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--clr-primary);">$0 USD</span>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" style="justify-content: center; width: 100%; height: 50px; margin-top: 24px;">
+                        Send Booking Request via WhatsApp <i class="fa-brands fa-whatsapp"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================================
+         MOBILE NAV PANEL SIDEBAR
+         ========================================================================= -->
+    <div class="mobile-nav-overlay" id="mobile-menu-overlay"></div>
+    <div class="mobile-nav-menu" id="mobile-menu-panel">
+        <div class="mobile-menu-close" id="mobile-menu-close">&times;</div>
+        <div class="mobile-nav-links">
+            <a href="index.html" class="mobile-nav-link" onclick="closeMobileMenu()">Home Base</a>
+            <a href="about.html" class="mobile-nav-link" onclick="closeMobileMenu()">Who We Are</a>
+            <a href="services.html" class="mobile-nav-link" onclick="closeMobileMenu()">Our Services</a>
+            <a href="packages.html" class="mobile-nav-link" onclick="closeMobileMenu()">Tour Packages</a>
+            <a href="gallery.html" class="mobile-nav-link" onclick="closeMobileMenu()">Gallery</a>
+            <a href="contact.html" class="mobile-nav-link" onclick="closeMobileMenu()">Contact</a>
+        </div>
+        <button class="btn-primary" style="justify-content: center; margin-top: 20px;" onclick="closeMobileMenu(); openBookingModal('General Inquiry');">
+            Book Now <i class="fa-brands fa-whatsapp"></i>
+        </button>
+    </div>
+
+    <!-- Custom Logic Script -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
